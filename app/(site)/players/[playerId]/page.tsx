@@ -6,7 +6,7 @@ import { TeamBadge } from "@/components/players/team-badge"
 import { getPlayerById, getSeasonStats, getCareerStats } from "@/lib/data/players"
 
 export const dynamic = "force-dynamic"
-export const revalidate = 4
+export const revalidate = 1
 
 interface PageProps {
   params: { playerId: string }

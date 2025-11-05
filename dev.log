@@ -1248,3 +1248,10 @@ Failed to fetch `Noto Sans JP` from Google Fonts.}
  GET / 200 in 34ms
  GET / 200 in 36ms
  GET / 200 in 44ms
+ ✓ Compiled in 2.6s (409 modules)
+ ✓ Compiled in 1052ms (409 modules)
+ GET /leaders 200 in 88ms
+ GET /leaders 200 in 39ms
+ GET /leaders 200 in 120ms
+ ✓ Compiled in 2.6s (409 modules)
+ ✓ Compiled in 1322ms (409 modules)
