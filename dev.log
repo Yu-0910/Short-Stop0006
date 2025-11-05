@@ -1206,3 +1206,45 @@ Failed to fetch `Noto Sans JP` from Google Fonts.}
  GET /leaders 200 in 40ms
  ✓ Compiled in 2.3s (851 modules)
  GET /leaders 200 in 433ms
+ ✓ Compiled in 2.3s (851 modules)
+ GET /leaders 200 in 948ms
+ ✓ Compiled in 1065ms (409 modules)
+ GET /leaders 200 in 57ms
+ GET /leaders 200 in 713ms
+ ✓ Compiled in 1035ms (409 modules)
+ GET /leaders 200 in 78ms
+ ✓ Compiled in 2.8s (851 modules)
+ ✓ Compiled in 906ms (409 modules)
+ GET /leaders 200 in 596ms
+ GET /leaders 200 in 115ms
+ ✓ Compiled in 1100ms (409 modules)
+ GET /leaders 200 in 70ms
+ GET /ranking/era 200 in 253ms
+ GET /ranking/era 200 in 93ms
+ GET /ranking/era 404 in 141ms
+ GET / 200 in 61ms
+ GET / 200 in 36ms
+ GET / 200 in 30ms
+ GET / 200 in 35ms
+ GET / 200 in 40ms
+ GET / 200 in 40ms
+ GET / 200 in 40ms
+ GET / 200 in 42ms
+ GET / 200 in 35ms
+ GET / 200 in 43ms
+ GET / 200 in 38ms
+ GET / 200 in 36ms
+ GET / 200 in 71ms
+ GET / 200 in 48ms
+ GET / 200 in 47ms
+ GET / 200 in 46ms
+ GET / 200 in 46ms
+ GET / 200 in 41ms
+ GET / 200 in 38ms
+ GET / 200 in 40ms
+ GET / 200 in 39ms
+ GET / 200 in 37ms
+ GET / 200 in 37ms
+ GET / 200 in 34ms
+ GET / 200 in 36ms
+ GET / 200 in 44ms
